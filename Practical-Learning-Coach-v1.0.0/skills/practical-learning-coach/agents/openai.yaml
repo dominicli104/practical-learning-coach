@@ -1,0 +1,14 @@
+interface:
+  display_name: Practical Learning Coach
+  short_description: Practise skills, spot mistakes and explain what you know
+  default_prompt: Use $practical-learning-coach to help me practise writing clear
+    acceptance criteria.
+  icon_small: "./assets/open-book.png"
+  icon_large: "./assets/open-book.svg"
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

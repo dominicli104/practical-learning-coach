@@ -1,0 +1,31 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "practical-learning-coach",
+  "version": "1.0.0",
+  "description": "Learn by doing with six coaching modes for hands-on practice, feedback and teach-back.",
+  "keywords": [
+    "learning",
+    "coaching",
+    "practice",
+    "study",
+    "teach-back"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Practical Learning Coach",
+        "shortDescription": "Learn by doing in six modes",
+        "longDescription": "Describe what you want to learn. The coach will suggest a mode and wait for your go-ahead. You can also choose a mode by number or name. Try a four-hour skill sprint, work through a realistic decision, decode a difficult passage, plan seven days of practice, check for blind spots or explain a topic in your own words. The coach asks one question at a time and gives feedback on your answers.",
+        "category": "Education",
+        "defaultPrompt": [
+          "I want to get better at explaining technical ideas to a client. Which mode fits?",
+          "Mode 2. Help me practise handling a last-minute change to a project.",
+          "Mode 5. Test how well I understand weighted averages."
+        ],
+        "brandColor": "#2863E8",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}
